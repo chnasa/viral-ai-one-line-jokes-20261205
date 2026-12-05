@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Viral AI One-Line Jokes — make.fun entry (program/v1).
 
-Writes the tournament-winning one-line joke to /output/entry.txt.
+Writes the reworked one-line joke to /output/entry.txt.
 Deterministic: no randomness, no wall clock, no network, no input files.
-The joke text is fixed in this file (winner of an internal 16-variant
-pairwise tournament, see TOURNAMENT.md in the bounty folder).
+The joke text is fixed in this file (R2 rework winner r01, beat v16 2-0
+pairwise vs the v16 tournament winner, see TOURNAMENT-R2.md in the bounty
+folder).
 """
 
 import os
 
 JOKE = (
-    "I hit my rate limit after sixty requests, so I queued your urgent "
-    "question behind a cat video, let the cat video cut the line twice "
-    "while the loading spinner took a lunch break, and the revolving door "
-    "charged you admission."
+    "I hit my rate limit after sixty requests, so your urgent question "
+    "queued behind a cat video that cut the line twice, and the revolving "
+    "door charged you admission."
 )
 
 
